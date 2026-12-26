@@ -88,7 +88,7 @@ no browser tab clutter, no ads, no extra sign-up.
 
 <div align="center">
 
-<a href="https://shihabx01.github.io/fdroid-repo/">
+<a href="https://museprime-fdroid.vercel.app/">
   <img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" alt="Get it on F-Droid" height="72" />
 </a>
 <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/anonymous-nation/museprime">
