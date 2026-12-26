@@ -13,23 +13,23 @@ no browser tab clutter, no ads, no extra sign-up.
 
 <br />
 
-[![Download for Windows](https://img.shields.io/badge/Download_for-Windows_x64-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/shihabx01/museprime/releases/latest)
+[![Download for Windows](https://img.shields.io/badge/Download_for-Windows_x64-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/anonymous-nation/museprime/releases/latest)
 &nbsp;
-[![Download for Linux](https://img.shields.io/badge/Download_for-Linux_x64-f59e0b?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/shihabx01/museprime/releases/latest)
+[![Download for Linux](https://img.shields.io/badge/Download_for-Linux_x64-f59e0b?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/anonymous-nation/museprime/releases/latest)
 &nbsp;
-[![Download for Android](https://img.shields.io/badge/Download_for-Android_APK-16a34a?style=for-the-badge&logo=android&logoColor=white)](https://github.com/shihabx01/museprime/releases/latest)
+[![Download for Android](https://img.shields.io/badge/Download_for-Android_APK-16a34a?style=for-the-badge&logo=android&logoColor=white)](https://github.com/anonymous-nation/museprime/releases/latest)
 &nbsp;
-[![Download for iOS](https://img.shields.io/badge/Download_for-iOS_IPA-111827?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/shihabx01/museprime/releases/latest)
+[![Download for iOS](https://img.shields.io/badge/Download_for-iOS_IPA-111827?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/anonymous-nation/museprime/releases/latest)
 
 <br />
 
-[![Release](https://img.shields.io/github/v/release/shihabx01/museprime?style=flat-square&color=2563eb&label=Version)](https://github.com/shihabx01/museprime/releases)
-[![Total Downloads](https://img.shields.io/github/downloads/shihabx01/museprime/total?style=flat-square&color=10b981&label=Downloads)](https://github.com/shihabx01/museprime/releases)
-[![Latest Downloads](https://img.shields.io/github/downloads/shihabx01/museprime/latest/total?style=flat-square&color=0ea5e9&label=Latest)](https://github.com/shihabx01/museprime/releases/latest)
+[![Release](https://img.shields.io/github/v/release/anonymous-nation/museprime?style=flat-square&color=2563eb&label=Version)](https://github.com/anonymous-nation/museprime/releases)
+[![Total Downloads](https://img.shields.io/github/downloads/anonymous-nation/museprime/total?style=flat-square&color=10b981&label=Downloads)](https://github.com/anonymous-nation/museprime/releases)
+[![Latest Downloads](https://img.shields.io/github/downloads/anonymous-nation/museprime/latest/total?style=flat-square&color=0ea5e9&label=Latest)](https://github.com/anonymous-nation/museprime/releases/latest)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Linux%20%7C%20Android%20%7C%20iOS-0ea5e9?style=flat-square)](#%EF%B8%8F-download)
 [![License](https://img.shields.io/badge/License-Apache_2.0-10b981?style=flat-square)](LICENSE)
-[![Build & Release](https://github.com/shihabx01/museprime/actions/workflows/release.yml/badge.svg)](https://github.com/shihabx01/museprime/actions/workflows/release.yml)
-[![Stars](https://img.shields.io/github/stars/shihabx01/museprime?style=social)](https://github.com/shihabx01/museprime/stargazers)
+[![Build & Release](https://github.com/anonymous-nation/museprime/actions/workflows/release.yml/badge.svg)](https://github.com/anonymous-nation/museprime/actions/workflows/release.yml)
+[![Stars](https://img.shields.io/github/stars/anonymous-nation/museprime?style=social)](https://github.com/anonymous-nation/museprime/stargazers)
 
 <p>
   <a href="#-features">Features</a> ·
@@ -91,10 +91,10 @@ no browser tab clutter, no ads, no extra sign-up.
 <a href="https://shihabx01.github.io/fdroid-repo/">
   <img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" alt="Get it on F-Droid" height="72" />
 </a>
-<a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/shihabx01/museprime">
+<a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/anonymous-nation/museprime">
   <img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="72" />
 </a>
-<a href="https://github.com/shihabx01/museprime/releases/latest">
+<a href="https://github.com/anonymous-nation/museprime/releases/latest">
   <img src="https://raw.githubusercontent.com/Kunzisoft/Github-badge/main/get-it-on-github.png" alt="Get it on GitHub" height="72" />
 </a>
 
@@ -102,15 +102,15 @@ no browser tab clutter, no ads, no extra sign-up.
 
 | Platform | Package | Requirements | Latest Release |
 | :--- | :--- | :--- | :--- |
-| 🪟 **Windows** | MSI Installer & Portable ZIP | Windows 10 / 11 (x64) | [**Download Latest (MSI / ZIP)**](https://github.com/shihabx01/museprime/releases/latest) |
-| 🐧 **Linux** | AppImage & `.deb` | Ubuntu 22.04+ / Debian / Arch / Fedora (x64) | [**Download Latest (`.AppImage` / `.deb`)**](https://github.com/shihabx01/museprime/releases/latest) |
-| 🤖 **Android** | Universal Signed APK (`.apk`) | Android 7.0+ (ARM64 & ARMv7a) | [**Download Latest `.apk`**](https://github.com/shihabx01/museprime/releases/latest) |
-| 🍎 **iOS** | Unsigned Sideload IPA (`.ipa`) | iOS 16.0+ (arm64 iPhone) | [**Download Latest `.ipa`**](https://github.com/shihabx01/museprime/releases/latest) · [**AltStore / SideStore Source**](https://raw.githubusercontent.com/shihabx01/museprime/main/altstore.json) |
+| 🪟 **Windows** | MSI Installer & Portable ZIP | Windows 10 / 11 (x64) | [**Download Latest (MSI / ZIP)**](https://github.com/anonymous-nation/museprime/releases/latest) |
+| 🐧 **Linux** | AppImage & `.deb` | Ubuntu 22.04+ / Debian / Arch / Fedora (x64) | [**Download Latest (`.AppImage` / `.deb`)**](https://github.com/anonymous-nation/museprime/releases/latest) |
+| 🤖 **Android** | Universal Signed APK (`.apk`) | Android 7.0+ (ARM64 & ARMv7a) | [**Download Latest `.apk`**](https://github.com/anonymous-nation/museprime/releases/latest) |
+| 🍎 **iOS** | Unsigned Sideload IPA (`.ipa`) | iOS 16.0+ (arm64 iPhone) | [**Download Latest `.ipa`**](https://github.com/anonymous-nation/museprime/releases/latest) · [**AltStore / SideStore Source**](https://raw.githubusercontent.com/anonymous-nation/museprime/main/altstore.json) |
 | 💻 **macOS** | Source build | macOS 14+ | [Build from source](#%EF%B8%8F-building-from-source) |
 
 > **Windows:** Installer is not code-signed yet — if SmartScreen prompts, click **More info → Run anyway**.  
 > **Android:** Allow **Install unknown apps** when prompted, then install the signed `.apk`. Future updates install in 1 click directly inside MusePrime, F-Droid, or Obtainium!  
-> **iOS:** Add our source (`https://raw.githubusercontent.com/shihabx01/museprime/main/altstore.json`) in **SideStore**, **AltStore**, **ESign**, **Feather**, or **Scarlet** for 1-tap install & updates — or sideload the `.ipa` directly with **Sideloadly** / **TrollStore**.
+> **iOS:** Add our source (`https://raw.githubusercontent.com/anonymous-nation/museprime/main/altstore.json`) in **SideStore**, **AltStore**, **ESign**, **Feather**, or **Scarlet** for 1-tap install & updates — or sideload the `.ipa` directly with **Sideloadly** / **TrollStore**.
 
 ---
 
@@ -234,6 +234,6 @@ Licensed under the **Apache License 2.0** — see [LICENSE](LICENSE) for full de
 
 Made with ❤️ by **[Shihab Mahmud](https://github.com/shihabx01)** 🇧🇩
 
-[Releases](https://github.com/shihabx01/museprime/releases) · [Report a Bug](https://github.com/shihabx01/museprime/issues/new?template=bug_report.yml) · [Request a Feature](https://github.com/shihabx01/museprime/issues/new?template=feature_request.yml) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+[Releases](https://github.com/anonymous-nation/museprime/releases) · [Report a Bug](https://github.com/anonymous-nation/museprime/issues/new?template=bug_report.yml) · [Request a Feature](https://github.com/anonymous-nation/museprime/issues/new?template=feature_request.yml) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
 </div>
